@@ -1,0 +1,22 @@
+DIFFERENCE REPORT
+Original uploaded repo root: /mnt/data/original_repo_extracted/SVC_Fall_25_SWE_Intern_Challenge-main
+
+Files ADDED by scaffolding/merge:
+- .github/workflows/ci.yml
+- scripts/test-db-setup.js
+- scripts/test-db-teardown.js
+- .env.example
+- TESTING_REPORT.md
+- SUBMISSION_NOTE.md
+- DIFFERENCE_REPORT.txt
+
+Files MODIFIED (overwritten with scaffolding or updated):
+None
+
+Files BACKED UP (original versions preserved as .bak):
+None
+
+Notes:
+- Production source files under server/src and client/src were NOT overwritten by this merge.
+- The merge updates vitest configs, adds test DB scripts, CI workflow, and TESTING_REPORT.md.
+- If you want me to replace the production code in this merged repo with different source files, provide those source files and I will integrate them.
